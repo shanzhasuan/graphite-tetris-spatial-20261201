@@ -1,0 +1,2031 @@
+{
+  "activeScenePath": "Sources/Scenes/D2Board.usda",
+  "detail": "full",
+  "scenes": [
+    {
+      "bundlePath": "Sources/Scenes/D2Board.usda",
+      "container": {
+        "appContainer": "WindowContainer",
+        "bounded": true,
+        "contentHost": "SpatialView",
+        "coordinateSystem": "right-handed, meters",
+        "editorType": "Volume",
+        "isDefault": false,
+        "showUISample": false,
+        "sizeDp": [
+          458,
+          870,
+          320
+        ],
+        "sizeMeters": [
+          0.36640000343322754,
+          0.6959999799728394,
+          0.25599998235702515
+        ],
+        "source": "editor-viewport-container-settings",
+        "spaceRequirement": "SharedSpace",
+        "unit": "DevicePoint",
+        "usageHint": "Use WindowContainer with SpatialView and keep loaded content inside the authored volume."
+      },
+      "entities": [
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "WellOrigin",
+          "parentPath": "Root",
+          "path": "Root/WellOrigin",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "Geometry",
+          "parentPath": "Root/WellOrigin",
+          "path": "Root/WellOrigin/Geometry",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "Shell",
+          "parentPath": "Root/WellOrigin/Geometry",
+          "path": "Root/WellOrigin/Geometry/Shell",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "Material_0",
+          "parentPath": "Root/WellOrigin/Geometry/Shell",
+          "path": "Root/WellOrigin/Geometry/Shell/Material_0",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "Material_1",
+          "parentPath": "Root/WellOrigin/Geometry/Shell",
+          "path": "Root/WellOrigin/Geometry/Shell/Material_1",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "Material_2",
+          "parentPath": "Root/WellOrigin/Geometry/Shell",
+          "path": "Root/WellOrigin/Geometry/Shell/Material_2",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "Material_3",
+          "parentPath": "Root/WellOrigin/Geometry/Shell",
+          "path": "Root/WellOrigin/Geometry/Shell/Material_3",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "Material_4",
+          "parentPath": "Root/WellOrigin/Geometry/Shell",
+          "path": "Root/WellOrigin/Geometry/Shell/Material_4",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "Material_5",
+          "parentPath": "Root/WellOrigin/Geometry/Shell",
+          "path": "Root/WellOrigin/Geometry/Shell/Material_5",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "Material_6",
+          "parentPath": "Root/WellOrigin/Geometry/Shell",
+          "path": "Root/WellOrigin/Geometry/Shell/Material_6",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "Material_11",
+          "parentPath": "Root/WellOrigin/Geometry/Shell",
+          "path": "Root/WellOrigin/Geometry/Shell/Material_11",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "Grid_10x20",
+          "parentPath": "Root/WellOrigin/Geometry",
+          "path": "Root/WellOrigin/Geometry/Grid_10x20",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "Material_7",
+          "parentPath": "Root/WellOrigin/Geometry/Grid_10x20",
+          "path": "Root/WellOrigin/Geometry/Grid_10x20/Material_7",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "ThreeLowLightInlays",
+          "parentPath": "Root/WellOrigin/Geometry",
+          "path": "Root/WellOrigin/Geometry/ThreeLowLightInlays",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "Material_8",
+          "parentPath": "Root/WellOrigin/Geometry/ThreeLowLightInlays",
+          "path": "Root/WellOrigin/Geometry/ThreeLowLightInlays/Material_8",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "Material_9",
+          "parentPath": "Root/WellOrigin/Geometry/ThreeLowLightInlays",
+          "path": "Root/WellOrigin/Geometry/ThreeLowLightInlays/Material_9",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "Material_10",
+          "parentPath": "Root/WellOrigin/Geometry/ThreeLowLightInlays",
+          "path": "Root/WellOrigin/Geometry/ThreeLowLightInlays/Material_10",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "Looks",
+          "parentPath": "Root/WellOrigin",
+          "path": "Root/WellOrigin/Looks",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "RearGraphite",
+          "parentPath": "Root/WellOrigin/Looks",
+          "path": "Root/WellOrigin/Looks/RearGraphite",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "DarkSeam",
+          "parentPath": "Root/WellOrigin/Looks",
+          "path": "Root/WellOrigin/Looks/DarkSeam",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "CastGraphite",
+          "parentPath": "Root/WellOrigin/Looks",
+          "path": "Root/WellOrigin/Looks/CastGraphite",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "MachinedEdge",
+          "parentPath": "Root/WellOrigin/Looks",
+          "path": "Root/WellOrigin/Looks/MachinedEdge",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "LipTop",
+          "parentPath": "Root/WellOrigin/Looks",
+          "path": "Root/WellOrigin/Looks/LipTop",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "InsideWall",
+          "parentPath": "Root/WellOrigin/Looks",
+          "path": "Root/WellOrigin/Looks/InsideWall",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "GridSeam",
+          "parentPath": "Root/WellOrigin/Looks",
+          "path": "Root/WellOrigin/Looks/GridSeam",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "GridSlate",
+          "parentPath": "Root/WellOrigin/Looks",
+          "path": "Root/WellOrigin/Looks/GridSlate",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "AccentOne",
+          "parentPath": "Root/WellOrigin/Looks",
+          "path": "Root/WellOrigin/Looks/AccentOne",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "AccentTwo",
+          "parentPath": "Root/WellOrigin/Looks",
+          "path": "Root/WellOrigin/Looks/AccentTwo",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "AccentThree",
+          "parentPath": "Root/WellOrigin/Looks",
+          "path": "Root/WellOrigin/Looks/AccentThree",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "BevelShade",
+          "parentPath": "Root/WellOrigin/Looks",
+          "path": "Root/WellOrigin/Looks/BevelShade",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [
+            {
+              "type": "DirectionalLightComponent"
+            }
+          ],
+          "light": {
+            "castsShadow": true,
+            "color": [
+              1,
+              0.9700000286102295,
+              0.9300000071525574,
+              1
+            ],
+            "direction": [
+              0.24287068843841553,
+              -0.33394718170166016,
+              -0.9107651114463806
+            ],
+            "intensity": 750,
+            "intensityUnit": "lux",
+            "shadowAutoProjectionMaxDistance": 5,
+            "shadowDepthBias": 0.009999999776482582,
+            "shadowFaceCulling": "back",
+            "shadowFixedOrthographicHeight": 10,
+            "shadowFixedOrthographicWidth": 10,
+            "shadowFixedZFar": 10,
+            "shadowFixedZNear": 0.009999999776482582,
+            "shadowProjection": "auto",
+            "type": "DirectionalLight"
+          },
+          "name": "SoftKey",
+          "parentPath": "Root",
+          "path": "Root/SoftKey",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              -0.3199999928474426,
+              0.4399999976158142,
+              1.2000000476837158
+            ],
+            "rotation": [
+              -0.17082802951335907,
+              -0.12423857301473618,
+              0,
+              0.9774367213249207
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        }
+      ],
+      "entityCount": 31,
+      "guid": "69312da0-4029-482a-9c96-25a635034d38",
+      "hierarchy": [
+        {
+          "active": true,
+          "children": [
+            {
+              "active": true,
+              "children": [
+                {
+                  "active": true,
+                  "children": [
+                    {
+                      "active": true,
+                      "children": [],
+                      "name": "Material_0",
+                      "path": "Root/WellOrigin/Geometry/Shell/Material_0",
+                      "transform": {
+                        "position": [
+                          0,
+                          0,
+                          0
+                        ],
+                        "rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ],
+                        "scale": [
+                          1,
+                          1,
+                          1
+                        ]
+                      },
+                      "type": "Entity"
+                    },
+                    {
+                      "active": true,
+                      "children": [],
+                      "name": "Material_1",
+                      "path": "Root/WellOrigin/Geometry/Shell/Material_1",
+                      "transform": {
+                        "position": [
+                          0,
+                          0,
+                          0
+                        ],
+                        "rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ],
+                        "scale": [
+                          1,
+                          1,
+                          1
+                        ]
+                      },
+                      "type": "Entity"
+                    },
+                    {
+                      "active": true,
+                      "children": [],
+                      "name": "Material_2",
+                      "path": "Root/WellOrigin/Geometry/Shell/Material_2",
+                      "transform": {
+                        "position": [
+                          0,
+                          0,
+                          0
+                        ],
+                        "rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ],
+                        "scale": [
+                          1,
+                          1,
+                          1
+                        ]
+                      },
+                      "type": "Entity"
+                    },
+                    {
+                      "active": true,
+                      "children": [],
+                      "name": "Material_3",
+                      "path": "Root/WellOrigin/Geometry/Shell/Material_3",
+                      "transform": {
+                        "position": [
+                          0,
+                          0,
+                          0
+                        ],
+                        "rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ],
+                        "scale": [
+                          1,
+                          1,
+                          1
+                        ]
+                      },
+                      "type": "Entity"
+                    },
+                    {
+                      "active": true,
+                      "children": [],
+                      "name": "Material_4",
+                      "path": "Root/WellOrigin/Geometry/Shell/Material_4",
+                      "transform": {
+                        "position": [
+                          0,
+                          0,
+                          0
+                        ],
+                        "rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ],
+                        "scale": [
+                          1,
+                          1,
+                          1
+                        ]
+                      },
+                      "type": "Entity"
+                    },
+                    {
+                      "active": true,
+                      "children": [],
+                      "name": "Material_5",
+                      "path": "Root/WellOrigin/Geometry/Shell/Material_5",
+                      "transform": {
+                        "position": [
+                          0,
+                          0,
+                          0
+                        ],
+                        "rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ],
+                        "scale": [
+                          1,
+                          1,
+                          1
+                        ]
+                      },
+                      "type": "Entity"
+                    },
+                    {
+                      "active": true,
+                      "children": [],
+                      "name": "Material_6",
+                      "path": "Root/WellOrigin/Geometry/Shell/Material_6",
+                      "transform": {
+                        "position": [
+                          0,
+                          0,
+                          0
+                        ],
+                        "rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ],
+                        "scale": [
+                          1,
+                          1,
+                          1
+                        ]
+                      },
+                      "type": "Entity"
+                    },
+                    {
+                      "active": true,
+                      "children": [],
+                      "name": "Material_11",
+                      "path": "Root/WellOrigin/Geometry/Shell/Material_11",
+                      "transform": {
+                        "position": [
+                          0,
+                          0,
+                          0
+                        ],
+                        "rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ],
+                        "scale": [
+                          1,
+                          1,
+                          1
+                        ]
+                      },
+                      "type": "Entity"
+                    }
+                  ],
+                  "name": "Shell",
+                  "path": "Root/WellOrigin/Geometry/Shell",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": true,
+                  "children": [
+                    {
+                      "active": true,
+                      "children": [],
+                      "name": "Material_7",
+                      "path": "Root/WellOrigin/Geometry/Grid_10x20/Material_7",
+                      "transform": {
+                        "position": [
+                          0,
+                          0,
+                          0
+                        ],
+                        "rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ],
+                        "scale": [
+                          1,
+                          1,
+                          1
+                        ]
+                      },
+                      "type": "Entity"
+                    }
+                  ],
+                  "name": "Grid_10x20",
+                  "path": "Root/WellOrigin/Geometry/Grid_10x20",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": true,
+                  "children": [
+                    {
+                      "active": true,
+                      "children": [],
+                      "name": "Material_8",
+                      "path": "Root/WellOrigin/Geometry/ThreeLowLightInlays/Material_8",
+                      "transform": {
+                        "position": [
+                          0,
+                          0,
+                          0
+                        ],
+                        "rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ],
+                        "scale": [
+                          1,
+                          1,
+                          1
+                        ]
+                      },
+                      "type": "Entity"
+                    },
+                    {
+                      "active": true,
+                      "children": [],
+                      "name": "Material_9",
+                      "path": "Root/WellOrigin/Geometry/ThreeLowLightInlays/Material_9",
+                      "transform": {
+                        "position": [
+                          0,
+                          0,
+                          0
+                        ],
+                        "rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ],
+                        "scale": [
+                          1,
+                          1,
+                          1
+                        ]
+                      },
+                      "type": "Entity"
+                    },
+                    {
+                      "active": true,
+                      "children": [],
+                      "name": "Material_10",
+                      "path": "Root/WellOrigin/Geometry/ThreeLowLightInlays/Material_10",
+                      "transform": {
+                        "position": [
+                          0,
+                          0,
+                          0
+                        ],
+                        "rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ],
+                        "scale": [
+                          1,
+                          1,
+                          1
+                        ]
+                      },
+                      "type": "Entity"
+                    }
+                  ],
+                  "name": "ThreeLowLightInlays",
+                  "path": "Root/WellOrigin/Geometry/ThreeLowLightInlays",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "name": "Geometry",
+              "path": "Root/WellOrigin/Geometry",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": true,
+              "children": [
+                {
+                  "active": true,
+                  "children": [],
+                  "name": "RearGraphite",
+                  "path": "Root/WellOrigin/Looks/RearGraphite",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": true,
+                  "children": [],
+                  "name": "DarkSeam",
+                  "path": "Root/WellOrigin/Looks/DarkSeam",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": true,
+                  "children": [],
+                  "name": "CastGraphite",
+                  "path": "Root/WellOrigin/Looks/CastGraphite",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": true,
+                  "children": [],
+                  "name": "MachinedEdge",
+                  "path": "Root/WellOrigin/Looks/MachinedEdge",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": true,
+                  "children": [],
+                  "name": "LipTop",
+                  "path": "Root/WellOrigin/Looks/LipTop",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": true,
+                  "children": [],
+                  "name": "InsideWall",
+                  "path": "Root/WellOrigin/Looks/InsideWall",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": true,
+                  "children": [],
+                  "name": "GridSeam",
+                  "path": "Root/WellOrigin/Looks/GridSeam",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": true,
+                  "children": [],
+                  "name": "GridSlate",
+                  "path": "Root/WellOrigin/Looks/GridSlate",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": true,
+                  "children": [],
+                  "name": "AccentOne",
+                  "path": "Root/WellOrigin/Looks/AccentOne",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": true,
+                  "children": [],
+                  "name": "AccentTwo",
+                  "path": "Root/WellOrigin/Looks/AccentTwo",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": true,
+                  "children": [],
+                  "name": "AccentThree",
+                  "path": "Root/WellOrigin/Looks/AccentThree",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": true,
+                  "children": [],
+                  "name": "BevelShade",
+                  "path": "Root/WellOrigin/Looks/BevelShade",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "name": "Looks",
+              "path": "Root/WellOrigin/Looks",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "name": "WellOrigin",
+          "path": "Root/WellOrigin",
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "children": [],
+          "name": "SoftKey",
+          "path": "Root/SoftKey",
+          "transform": {
+            "position": [
+              -0.3199999928474426,
+              0.4399999976158142,
+              1.2000000476837158
+            ],
+            "rotation": [
+              -0.17082802951335907,
+              -0.12423857301473618,
+              0,
+              0.9774367213249207
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        }
+      ],
+      "id": "scene:d2board:1181dba05caf6e76",
+      "name": "D2Board",
+      "rootCount": 2,
+      "sourcePath": "Sources/Scenes/D2Board.usda",
+      "warnings": [
+        {
+          "code": "MATERIAL_NOT_IN_BUNDLE",
+          "detail": {
+            "componentType": "ModelComponent",
+            "entityPath": "Root/WellOrigin/Geometry/Shell",
+            "materialPath": "Scenes/D2Board/D2Well/Looks/RearGraphite",
+            "sourcePath": "Sources/Scenes/D2Board.usda"
+          },
+          "message": "Material is absent from the packed resource index; skipped its resource summary."
+        },
+        {
+          "code": "MATERIAL_NOT_IN_BUNDLE",
+          "detail": {
+            "componentType": "ModelComponent",
+            "entityPath": "Root/WellOrigin/Geometry/Shell",
+            "materialPath": "Scenes/D2Board/D2Well/Looks/DarkSeam",
+            "sourcePath": "Sources/Scenes/D2Board.usda"
+          },
+          "message": "Material is absent from the packed resource index; skipped its resource summary."
+        },
+        {
+          "code": "MATERIAL_NOT_IN_BUNDLE",
+          "detail": {
+            "componentType": "ModelComponent",
+            "entityPath": "Root/WellOrigin/Geometry/Shell",
+            "materialPath": "Scenes/D2Board/D2Well/Looks/CastGraphite",
+            "sourcePath": "Sources/Scenes/D2Board.usda"
+          },
+          "message": "Material is absent from the packed resource index; skipped its resource summary."
+        },
+        {
+          "code": "MATERIAL_NOT_IN_BUNDLE",
+          "detail": {
+            "componentType": "ModelComponent",
+            "entityPath": "Root/WellOrigin/Geometry/Shell",
+            "materialPath": "Scenes/D2Board/D2Well/Looks/MachinedEdge",
+            "sourcePath": "Sources/Scenes/D2Board.usda"
+          },
+          "message": "Material is absent from the packed resource index; skipped its resource summary."
+        },
+        {
+          "code": "MATERIAL_NOT_IN_BUNDLE",
+          "detail": {
+            "componentType": "ModelComponent",
+            "entityPath": "Root/WellOrigin/Geometry/Shell",
+            "materialPath": "Scenes/D2Board/D2Well/Looks/LipTop",
+            "sourcePath": "Sources/Scenes/D2Board.usda"
+          },
+          "message": "Material is absent from the packed resource index; skipped its resource summary."
+        },
+        {
+          "code": "MATERIAL_NOT_IN_BUNDLE",
+          "detail": {
+            "componentType": "ModelComponent",
+            "entityPath": "Root/WellOrigin/Geometry/Shell",
+            "materialPath": "Scenes/D2Board/D2Well/Looks/InsideWall",
+            "sourcePath": "Sources/Scenes/D2Board.usda"
+          },
+          "message": "Material is absent from the packed resource index; skipped its resource summary."
+        },
+        {
+          "code": "MATERIAL_NOT_IN_BUNDLE",
+          "detail": {
+            "componentType": "ModelComponent",
+            "entityPath": "Root/WellOrigin/Geometry/Shell",
+            "materialPath": "Scenes/D2Board/D2Well/Looks/GridSeam",
+            "sourcePath": "Sources/Scenes/D2Board.usda"
+          },
+          "message": "Material is absent from the packed resource index; skipped its resource summary."
+        },
+        {
+          "code": "MATERIAL_NOT_IN_BUNDLE",
+          "detail": {
+            "componentType": "ModelComponent",
+            "entityPath": "Root/WellOrigin/Geometry/Shell",
+            "materialPath": "Scenes/D2Board/D2Well/Looks/BevelShade",
+            "sourcePath": "Sources/Scenes/D2Board.usda"
+          },
+          "message": "Material is absent from the packed resource index; skipped its resource summary."
+        },
+        {
+          "code": "MATERIAL_NOT_IN_BUNDLE",
+          "detail": {
+            "componentType": "ModelComponent",
+            "entityPath": "Root/WellOrigin/Geometry/Grid_10x20",
+            "materialPath": "Scenes/D2Board/D2Well/Looks/GridSlate",
+            "sourcePath": "Sources/Scenes/D2Board.usda"
+          },
+          "message": "Material is absent from the packed resource index; skipped its resource summary."
+        },
+        {
+          "code": "MATERIAL_NOT_IN_BUNDLE",
+          "detail": {
+            "componentType": "ModelComponent",
+            "entityPath": "Root/WellOrigin/Geometry/ThreeLowLightInlays",
+            "materialPath": "Scenes/D2Board/D2Well/Looks/AccentOne",
+            "sourcePath": "Sources/Scenes/D2Board.usda"
+          },
+          "message": "Material is absent from the packed resource index; skipped its resource summary."
+        },
+        {
+          "code": "MATERIAL_NOT_IN_BUNDLE",
+          "detail": {
+            "componentType": "ModelComponent",
+            "entityPath": "Root/WellOrigin/Geometry/ThreeLowLightInlays",
+            "materialPath": "Scenes/D2Board/D2Well/Looks/AccentTwo",
+            "sourcePath": "Sources/Scenes/D2Board.usda"
+          },
+          "message": "Material is absent from the packed resource index; skipped its resource summary."
+        },
+        {
+          "code": "MATERIAL_NOT_IN_BUNDLE",
+          "detail": {
+            "componentType": "ModelComponent",
+            "entityPath": "Root/WellOrigin/Geometry/ThreeLowLightInlays",
+            "materialPath": "Scenes/D2Board/D2Well/Looks/AccentThree",
+            "sourcePath": "Sources/Scenes/D2Board.usda"
+          },
+          "message": "Material is absent from the packed resource index; skipped its resource summary."
+        },
+        {
+          "code": "MATERIAL_NOT_IN_BUNDLE",
+          "detail": {
+            "componentType": "MaterialKeepComponent",
+            "entityPath": "Root/WellOrigin/Looks/RearGraphite",
+            "materialPath": "Scenes/D2Board/D2Well/Looks/RearGraphite",
+            "sourcePath": "Sources/Scenes/D2Board.usda"
+          },
+          "message": "Material is absent from the packed resource index; skipped its resource summary."
+        },
+        {
+          "code": "MATERIAL_NOT_IN_BUNDLE",
+          "detail": {
+            "componentType": "MaterialKeepComponent",
+            "entityPath": "Root/WellOrigin/Looks/DarkSeam",
+            "materialPath": "Scenes/D2Board/D2Well/Looks/DarkSeam",
+            "sourcePath": "Sources/Scenes/D2Board.usda"
+          },
+          "message": "Material is absent from the packed resource index; skipped its resource summary."
+        },
+        {
+          "code": "MATERIAL_NOT_IN_BUNDLE",
+          "detail": {
+            "componentType": "MaterialKeepComponent",
+            "entityPath": "Root/WellOrigin/Looks/CastGraphite",
+            "materialPath": "Scenes/D2Board/D2Well/Looks/CastGraphite",
+            "sourcePath": "Sources/Scenes/D2Board.usda"
+          },
+          "message": "Material is absent from the packed resource index; skipped its resource summary."
+        },
+        {
+          "code": "MATERIAL_NOT_IN_BUNDLE",
+          "detail": {
+            "componentType": "MaterialKeepComponent",
+            "entityPath": "Root/WellOrigin/Looks/MachinedEdge",
+            "materialPath": "Scenes/D2Board/D2Well/Looks/MachinedEdge",
+            "sourcePath": "Sources/Scenes/D2Board.usda"
+          },
+          "message": "Material is absent from the packed resource index; skipped its resource summary."
+        },
+        {
+          "code": "MATERIAL_NOT_IN_BUNDLE",
+          "detail": {
+            "componentType": "MaterialKeepComponent",
+            "entityPath": "Root/WellOrigin/Looks/LipTop",
+            "materialPath": "Scenes/D2Board/D2Well/Looks/LipTop",
+            "sourcePath": "Sources/Scenes/D2Board.usda"
+          },
+          "message": "Material is absent from the packed resource index; skipped its resource summary."
+        },
+        {
+          "code": "MATERIAL_NOT_IN_BUNDLE",
+          "detail": {
+            "componentType": "MaterialKeepComponent",
+            "entityPath": "Root/WellOrigin/Looks/InsideWall",
+            "materialPath": "Scenes/D2Board/D2Well/Looks/InsideWall",
+            "sourcePath": "Sources/Scenes/D2Board.usda"
+          },
+          "message": "Material is absent from the packed resource index; skipped its resource summary."
+        },
+        {
+          "code": "MATERIAL_NOT_IN_BUNDLE",
+          "detail": {
+            "componentType": "MaterialKeepComponent",
+            "entityPath": "Root/WellOrigin/Looks/GridSeam",
+            "materialPath": "Scenes/D2Board/D2Well/Looks/GridSeam",
+            "sourcePath": "Sources/Scenes/D2Board.usda"
+          },
+          "message": "Material is absent from the packed resource index; skipped its resource summary."
+        },
+        {
+          "code": "MATERIAL_NOT_IN_BUNDLE",
+          "detail": {
+            "componentType": "MaterialKeepComponent",
+            "entityPath": "Root/WellOrigin/Looks/GridSlate",
+            "materialPath": "Scenes/D2Board/D2Well/Looks/GridSlate",
+            "sourcePath": "Sources/Scenes/D2Board.usda"
+          },
+          "message": "Material is absent from the packed resource index; skipped its resource summary."
+        },
+        {
+          "code": "MATERIAL_NOT_IN_BUNDLE",
+          "detail": {
+            "componentType": "MaterialKeepComponent",
+            "entityPath": "Root/WellOrigin/Looks/AccentOne",
+            "materialPath": "Scenes/D2Board/D2Well/Looks/AccentOne",
+            "sourcePath": "Sources/Scenes/D2Board.usda"
+          },
+          "message": "Material is absent from the packed resource index; skipped its resource summary."
+        },
+        {
+          "code": "MATERIAL_NOT_IN_BUNDLE",
+          "detail": {
+            "componentType": "MaterialKeepComponent",
+            "entityPath": "Root/WellOrigin/Looks/AccentTwo",
+            "materialPath": "Scenes/D2Board/D2Well/Looks/AccentTwo",
+            "sourcePath": "Sources/Scenes/D2Board.usda"
+          },
+          "message": "Material is absent from the packed resource index; skipped its resource summary."
+        },
+        {
+          "code": "MATERIAL_NOT_IN_BUNDLE",
+          "detail": {
+            "componentType": "MaterialKeepComponent",
+            "entityPath": "Root/WellOrigin/Looks/AccentThree",
+            "materialPath": "Scenes/D2Board/D2Well/Looks/AccentThree",
+            "sourcePath": "Sources/Scenes/D2Board.usda"
+          },
+          "message": "Material is absent from the packed resource index; skipped its resource summary."
+        },
+        {
+          "code": "MATERIAL_NOT_IN_BUNDLE",
+          "detail": {
+            "componentType": "MaterialKeepComponent",
+            "entityPath": "Root/WellOrigin/Looks/BevelShade",
+            "materialPath": "Scenes/D2Board/D2Well/Looks/BevelShade",
+            "sourcePath": "Sources/Scenes/D2Board.usda"
+          },
+          "message": "Material is absent from the packed resource index; skipped its resource summary."
+        }
+      ],
+      "runtimeSceneKey": "Scenes/D2Board"
+    }
+  ],
+  "schemaVersion": "0.1",
+  "scope": "bundle_scenes",
+  "source": "pack_editor_bundle",
+  "sourceTool": "export_bundle_scene_manifest",
+  "warnings": [],
+  "runtimeSceneRoot": "Sources"
+}

@@ -1,0 +1,154 @@
+#usda 1.0
+(
+    customLayerData = {
+        string Copyright = "Copyright 2022 - 2024 PICO. All rights reserved."
+        string RuntimeVersion = "Runtime V6.3.0.0.mol.20261101"
+        string Version = "Spatial Editor V6.3.7"
+    }
+    defaultPrim = "Root"
+    metersPerUnit = 1
+    upAxis = "Y"
+)
+
+def Xform "Root"
+{
+    def "WellOrigin" (
+        prepend references = @../AI-Asset/D2Well.usdz@
+    )
+    {
+        quatf xformOp:orient = (1, 0, 0, 0) (
+            customData = {
+                float3 euler = (0, 0, 0)
+            }
+        )
+        float3 xformOp:scale = (1, 1, 1)
+        float3 xformOp:translate = (0, 0, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+    }
+
+    def "Tile_T" (
+        prepend references = @../AI-Asset/D2TileT.usdz@
+    )
+    {
+        quatf xformOp:orient = (1, 0, 0, 0) (
+            customData = {
+                float3 euler = (0, 0, 0)
+            }
+        )
+        float3 xformOp:scale = (1, 1, 1)
+        float3 xformOp:translate = (-0.144, -0.304, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+    }
+
+    def "Tile_O" (
+        prepend references = @../AI-Asset/D2TileO.usdz@
+    )
+    {
+        quatf xformOp:orient = (1, 0, 0, 0)
+        float3 xformOp:scale = (1, 1, 1)
+        float3 xformOp:translate = (-0.112, -0.304, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+    }
+
+    def "Tile_I" (
+        prepend references = @../AI-Asset/D2TileI.usdz@
+    )
+    {
+        quatf xformOp:orient = (1, 0, 0, 0) (
+            customData = {
+                float3 euler = (0, 0, 0)
+            }
+        )
+        float3 xformOp:scale = (1, 1, 1)
+        float3 xformOp:translate = (-0.08, -0.304, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+    }
+
+    def "Tile_L" (
+        prepend references = @../AI-Asset/D2TileL.usdz@
+    )
+    {
+        quatf xformOp:orient = (1, 0, 0, 0) (
+            customData = {
+                float3 euler = (0, 0, 0)
+            }
+        )
+        float3 xformOp:scale = (1, 1, 1)
+        float3 xformOp:translate = (-0.048, -0.304, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+    }
+
+    def "Tile_J" (
+        prepend references = @../AI-Asset/D2TileJ.usdz@
+    )
+    {
+        quatf xformOp:orient = (1, 0, 0, 0) (
+            customData = {
+                float3 euler = (0, 0, 0)
+            }
+        )
+        float3 xformOp:scale = (1, 1, 1)
+        float3 xformOp:translate = (0.144, -0.304, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+    }
+
+    def "Tile_S" (
+        prepend references = @../AI-Asset/D2TileS.usdz@
+    )
+    {
+        quatf xformOp:orient = (1, 0, 0, 0) (
+            customData = {
+                float3 euler = (0, 0, 0)
+            }
+        )
+        float3 xformOp:scale = (1, 1, 1)
+        float3 xformOp:translate = (0.144, -0.272, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+    }
+
+    def "Tile_Z" (
+        prepend references = @../AI-Asset/D2TileZ.usdz@
+    )
+    {
+        quatf xformOp:orient = (1, 0, 0, 0) (
+            customData = {
+                float3 euler = (0, 0, 0)
+            }
+        )
+        float3 xformOp:scale = (1, 1, 1)
+        float3 xformOp:translate = (0.112, -0.272, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+    }
+
+    def "Tile_Neutral" (
+        prepend references = @../AI-Asset/D2TileNeutral.usdz@
+    )
+    {
+        quatf xformOp:orient = (1, 0, 0, 0)
+        float3 xformOp:scale = (1, 1, 1)
+        float3 xformOp:translate = (-0.016, -0.176, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+    }
+
+    def Xform "SoftKey"
+    {
+        quatf xformOp:orient = (0.9774367, -0.17082803, -0.12423857, 0) (
+            customData = {
+                float3 euler = (-19.50853, -14.9314165, 2.5810208)
+            }
+        )
+        float3 xformOp:scale = (1, 1, 1)
+        float3 xformOp:translate = (-0.32, 0.44, 1.2)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+        def SpatialComponent "DirectionalLightComponent"
+        {
+            bool castsShadowEnabled = 1
+            color4f color = (1, 0.97, 0.93, 1)
+            uniform token info:id = "DirectionalLightComponent"
+            uint64 info:typeId = 2727022354109603371
+            float intensity = 750
+        }
+    }
+}
+

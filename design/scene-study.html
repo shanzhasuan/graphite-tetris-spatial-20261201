@@ -1,0 +1,44 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>石墨台 · 造型研究</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% 15%,#334d58,#101d26 74%);color:#e7f4f7;font:16px system-ui}main{margin:40px auto;width:980px}header{display:flex;align-items:end;justify-content:space-between;border-bottom:1px solid #65808c;padding-bottom:16px}h1,h2,p{margin:0}h1{font-size:35px}h2{font-size:18px}p{color:#b2c6cf}section{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:20px}figure{margin:0;border:1px solid #516c77;border-radius:18px;overflow:hidden;background:radial-gradient(ellipse at 45% 35%,#4e6770,#243942 80%)}svg{display:block;width:100%;height:500px}figcaption{background:#172832;padding:16px;display:grid;gap:4px}
+</style>
+<main><header><div><p>俄罗斯方块　／　空间造型研究</p><h1>石墨台</h1></div><p>设计目标图 · 非成品资产</p></header><section>
+<figure><svg id="whole" viewBox="0 0 480 500" aria-label="控制台的斜角外观"></svg><figcaption><h2>浅槽 + 低反光外壳</h2><p>正面游玩；斜角只用来检查面板间距与厚度。</p></figcaption></figure>
+<figure><svg id="detail" viewBox="0 0 480 500" aria-label="放大观察可玩格的平面和倒角"></svg><figcaption><h2>格位间隙 + 有色实体格</h2><p>窄倒角提亮边缘，格面保持大而清楚；不做透明折射。</p></figcaption></figure>
+</section></main>
+<script>
+const palette={T:'#cc8ceb',O:'#f8cd6f',I:'#69dceb',L:'#f5a66c',J:'#779cf3',S:'#85d1a4',Z:'#f98a90'};
+const rows=['J.........','JJ.SS.....','J.SS....LO','ZZS.T..LLO','IZZ.TT.LOO','IOOOT.JJOO','IOOSSZJJ.L','IIIISZZL.J'];
+const shade=(hex,f)=>'#'+[1,3,5].map(i=>Math.max(0,Math.min(255,Math.round(parseInt(hex.slice(i,i+2),16)*f))).toString(16).padStart(2,'0')).join('');
+function render(id, cam, zoom, focus, draw){
+  const [a,b]=cam.map(n=>n*Math.PI/180),c=Math.cos(a),s=Math.sin(a),d=Math.cos(b),t=Math.sin(b);
+  const screen=([x,y,z])=>{x-=focus[0];y-=focus[1];z-=focus[2];return [240+(x*c-z*s)*zoom,250+(y*d+(x*s+z*c)*t)*zoom,(x*s+z*c)*d-y*t]};
+  const faces=[];let plane=0;
+  function face(v,col,edge='',bottom=col){const p=v.map(screen),cross=(p[1][0]-p[0][0])*(p[2][1]-p[0][1])-(p[1][1]-p[0][1])*(p[2][0]-p[0][0]); if(cross<=0)return; faces.push({p,col,edge,bottom,plane,depth:p.reduce((v,k)=>v+k[2],0)/p.length});}
+  const ring=(x,y,w,h,z)=>[[x,y,z],[x+w,y,z],[x+w,y+h,z],[x,y+h,z]];
+  function tile(x,y,w,h,z,depth,col,bev,gloss=true){
+    plane=z;
+    const base=ring(x,y,w,h,z-depth), rim=ring(x,y,w,h,z-bev), front=ring(x+bev,y+bev,w-2*bev,h-2*bev,z);
+    face(front,shade(col,gloss?1.14:1.06),'',shade(col,.88));
+    for(let i=0;i<4;i++){const j=(i+1)%4;face([base[i],base[j],rim[j],rim[i]],shade(col,[.82,.62,.50,.73][i])); if(bev)face([rim[i],rim[j],front[j],front[i]],shade(col,[1.44,.83,.69,1.24][i]));}
+  }
+  draw(tile);
+  const defs=[], output=faces.sort((a,b)=>a.plane-b.plane||a.depth-b.depth).map((f,i)=>{let color=f.col;if(f.bottom!==f.col){defs.push(`<linearGradient id="${id}-${i}" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="${f.col}"/><stop offset="1" stop-color="${f.bottom}"/></linearGradient>`); color=`url(#${id}-${i})`;}return `<polygon points="${f.p.map(p=>p.slice(0,2).map(n=>n.toFixed(2)).join(',')).join(' ')}" fill="${color}" stroke="${f.edge||color}" stroke-width=".5"/>`;});
+  document.getElementById(id).innerHTML=`<defs>${defs.join('')}</defs>${output.join('')}`;
+}
+function cabinet(tile,panel){
+  tile(-17,-20,304,580,0,39,'#24353e',5,false);
+  tile(0,0,270,540,2,2,'#12272e',0,false);
+  for(let x=0;x<10;x++)for(let y=0;y<20;y++)tile(x*27+0.7,y*27+0.7,25.6,25.6,3,1,'#1b3039',0,false);
+  for(const [y,row] of rows.entries())for(const [x,type] of [...row].entries())if(type!=='.')tile(x*27+1.5,(y+12)*27+1.5,24,24,15,12,palette[type],2.3);
+  for(const [x,y] of [[5,6],[4,7],[5,7],[6,7]])tile(x*27+1.5,y*27+1.5,24,24,15,12,palette.T,2.3);
+  for(let i=0;i<3;i++)tile(6+i*15,-11,10,3,2,2,shade('#9ee8d4',1-i*.21),1);
+  if(panel){tile(320,-17,310,574,1,7,'#29404a',5,false);
+    for(const [x,y,w,h] of [[343,24,146,15],[343,70,260,1],[343,112,85,20],[510,113,75,14],[343,207,260,1],[343,265,260,1],[343,427,121,38],[481,427,121,38],[343,477,121,38],[481,477,121,38]]) tile(x,y,w,h,2,1,'#45636e',1,false);
+    tile(478,216,124,41,2,1,'#14262f',2,false);
+    for(const x of [521,537])for(const y of [221,237])tile(x,y,14,14,4,2,palette.O,1.4);
+  }
+}
+render('whole',[16,-10],.70,[306,275,0],t=>cabinet(t,true));
+render('detail',[25,-16],2.0,[151,432,0],t=>cabinet(t,false));
+</script></html>

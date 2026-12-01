@@ -1,0 +1,20 @@
+{
+  "faceSRGB": {
+    "T": "C98DEC",
+    "O": "F8CD6F",
+    "I": "69DCEB",
+    "L": "F5A66C",
+    "J": "779CF3",
+    "S": "85D1A4",
+    "Z": "F98A90",
+    "Neutral": "A8B5C0"
+  },
+  "faceSurface": "opaque matte PBR",
+  "partNames": [
+    "Face",
+    "Side",
+    "BevelShadow",
+    "BevelKey",
+    "BevelFill"
+  ]
+}

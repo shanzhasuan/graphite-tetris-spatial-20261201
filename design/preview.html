@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>俄罗斯方块 · 设计 Preview</title>
+  <link rel="stylesheet" href="runtime/tokens.css">
+  <link rel="stylesheet" href="preview.css">
+  <script defer src="runtime/components.js"></script>
+  <script defer src="preview.js"></script>
+</head>
+<body data-state="ready">
+  <sui-volume id="arcade-volume" width="744" height="654" depth="120" data-design-note="固定默认尺寸；保留系统移动，不在游戏内提供旋转或尺寸调节。物理比例、窗口裁切与操作范围见功能说明。">
+    <main id="cabinet" data-region="arcade-composition">
+      <section id="playfield" data-region="3d-well" aria-label="俄罗斯方块棋盘">
+        <div class="case-edge"><i></i><i></i><i></i></div>
+        <div id="board-grid" aria-hidden="true"></div>
+        <div class="case-foot"></div>
+      </section>
+      <sui-attachment-panel id="game-panel" size="320 574" alignment="CENTER" background="transparent" aria-label="本局信息与操作">
+        <div slot="content" class="panel" style="display:flex; flex-direction:column; gap:18px" data-design-note="壳体右侧的控制台主题支撑面，原生保持不透明可读；板面从属于显示组固定锚点。">
+          <header id="panel-header">
+            <sui-text class="eyebrow" text="离线单人" text-style="labelLarge" color="var(--arcade-muted)"></sui-text>
+            <sui-text text="俄罗斯方块" text-style="displayLarge" color="var(--arcade-ink)"></sui-text>
+          </header>
+          <section id="readouts" data-region="scoreboard" aria-label="计分板">
+            <div id="score-block" class="metric"><sui-text text="分数" text-style="labelLarge" color="var(--arcade-muted)"></sui-text><sui-text id="score" text="0" text-style="displayLarge" color="var(--arcade-ink)"></sui-text></div>
+            <div class="metric"><sui-text text="最高分" text-style="labelLarge" color="var(--arcade-muted)"></sui-text><sui-text id="best" text="2,400" text-style="titleLarge" color="var(--arcade-ink)"></sui-text></div>
+            <div class="metric"><sui-text text="消行" text-style="labelLarge" color="var(--arcade-muted)"></sui-text><sui-text id="lines" text="0" text-style="headlineLarge" color="var(--arcade-ink)"></sui-text></div>
+            <div class="metric"><sui-text text="等级" text-style="labelLarge" color="var(--arcade-muted)"></sui-text><sui-text id="level" text="1" text-style="headlineLarge" color="var(--arcade-ink)"></sui-text></div>
+          </section>
+          <section id="next-region" data-region="next-piece" aria-label="下一块">
+            <sui-text text="下一块" text-style="titleMedium" color="var(--arcade-ink)"></sui-text>
+            <div class="next-socket" id="next-shape" role="img" aria-label="尚未开始"></div>
+          </section>
+          <section id="ready-view" class="session" data-region="ready-actions">
+            <sui-text text="填满一行即可消除。" text-style="titleMedium" color="var(--arcade-ink)"></sui-text>
+            <sui-text text="左摇杆左右移动、向下加速；右手柄 A 旋转。也可以点击面板按钮。" text-style="bodyLargeMultiline" color="var(--arcade-muted)"></sui-text>
+            <div class="actions"><sui-button id="start" size="regular" action="start" container-color="var(--arcade-primary)" content-color="var(--arcade-primary-ink)" data-design-note="开始新局，读本地最高分后生成当前块和下一块；点击释放后启动计时。"><sui-text text="开始游戏"></sui-text></sui-button></div>
+          </section>
+          <section id="playing-view" class="session" data-region="play-actions" hidden>
+            <div class="play-header">
+              <sui-text text="摇杆移／降 · A 旋转" text-style="bodyLargeMultiline" color="var(--arcade-muted)"></sui-text>
+              <sui-button id="pause" size="regular" action="pause" container-color="var(--arcade-key)" content-color="var(--arcade-ink)"><sui-text text="暂停"></sui-text></sui-button>
+            </div>
+            <div class="pad" aria-label="指向操作">
+              <sui-button id="left" size="regular" action="left" container-color="var(--arcade-key)" content-color="var(--arcade-ink)"><sui-text text="左移"></sui-text></sui-button>
+              <sui-button id="right" size="regular" action="right" container-color="var(--arcade-key)" content-color="var(--arcade-ink)"><sui-text text="右移"></sui-text></sui-button>
+              <sui-button id="down" size="regular" action="down" container-color="var(--arcade-key)" content-color="var(--arcade-ink)"><sui-text text="下移"></sui-text></sui-button>
+              <sui-button id="rotate" size="regular" action="rotate" container-color="var(--arcade-key)" content-color="var(--arcade-ink)"><sui-text text="旋转"></sui-text></sui-button>
+            </div>
+          </section>
+          <section id="paused-view" class="session" data-region="pause-actions" hidden>
+            <sui-text text="已暂停" text-style="headlineLarge" color="var(--arcade-ink)"></sui-text>
+            <sui-text text="当前方块和进度已保留。" text-style="bodyLargeMultiline" color="var(--arcade-muted)"></sui-text>
+            <div class="actions pair">
+              <sui-button id="abandon" size="regular" action="abandon" container-color="var(--arcade-key)" content-color="var(--arcade-ink)"><sui-text text="结束本局"></sui-text></sui-button>
+              <sui-button id="resume" size="regular" action="resume" container-color="var(--arcade-primary)" content-color="var(--arcade-primary-ink)" data-design-note="保持原棋盘、当前块、预览及剩余落锁延迟；继续即启动新的重力间隔。摇杆回中与 A 释放仅重新启用物理输入。"><sui-text text="继续游戏"></sui-text></sui-button>
+            </div>
+          </section>
+          <section id="confirm-view" class="session" data-region="confirm-abandon" hidden>
+            <sui-text text="结束本局？" text-style="headlineLarge" color="var(--arcade-ink)"></sui-text>
+            <sui-text text="本局进度将清空，最高分会保留。" text-style="bodyLargeMultiline" color="var(--arcade-muted)"></sui-text>
+            <div class="actions pair">
+              <sui-button id="confirm-abandon" size="regular" action="confirm-abandon" container-color="var(--arcade-warning)" content-color="var(--arcade-primary-ink)"><sui-text text="结束本局"></sui-text></sui-button>
+              <sui-button id="cancel-abandon" size="regular" action="cancel-abandon" container-color="var(--arcade-primary)" content-color="var(--arcade-primary-ink)"><sui-text text="取消"></sui-text></sui-button>
+            </div>
+          </section>
+          <section id="ended-view" class="session" data-region="result-actions" hidden>
+            <sui-text text="游戏结束" text-style="headlineLarge" color="var(--arcade-ink)"></sui-text>
+            <sui-text id="end-reason" text="顶部没有空间放下新方块。" text-style="bodyLargeMultiline" color="var(--arcade-muted)"></sui-text>
+            <div class="actions"><sui-button id="retry" size="regular" action="retry" container-color="var(--arcade-primary)" content-color="var(--arcade-primary-ink)" data-design-note="启动干净新局，保留最高分；丢弃旧局的定时回调与输入。"><sui-text text="再玩一局"></sui-text></sui-button></div>
+          </section>
+        </div>
+      </sui-attachment-panel>
+    </main>
+  </sui-volume>
+  <script type="application/json" id="preview-resources">
+  {"files":["assets/app-icon/icon_bg.png","assets/app-icon/icon_fg2.png","assets/app-icon/icon_preview.png"]}
+  </script>
+  <script type="application/json" id="scene-design-notes">
+  {
+    "playfield": {
+      "represents":"Shallow freestanding arcade well with individually resolved beveled cells",
+      "previewRepresentation":"Frontal CSS mockup with a deterministic sample stack and landing outline; see scene study for shell and relief targets",
+      "assetStatus":"to-create",
+      "appearance":["Low-gloss graphite shell with a recessed ordered grid","Opaque acrylic-like cell faces, narrow bevel, low reflections"],
+      "behaviors":["Board stays fixed relative to the Volume","Cell translation and rotations remain on its face plane"],
+      "previewLimitations":["Gravity, persistence, controller routing, depth and rays are not simulated"]
+    },
+    "game-panel": {
+      "relationship":"To the right of the well, aligned with the cabinet center, with a stable gap and clear sight line",
+      "followBehavior":"Follow the arcade display root only, never the active piece or wearer head"
+    }
+  }
+  </script>
+</body>
+</html>

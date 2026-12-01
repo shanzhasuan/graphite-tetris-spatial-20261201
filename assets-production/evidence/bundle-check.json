@@ -1,0 +1,100 @@
+{
+  "gate": {
+    "status": "pass",
+    "sceneManifestWritten": true,
+    "acceptedSceneMatched": true
+  },
+  "runtimeSceneKey": "Scenes/D2Board",
+  "sourcePath": "Sources/Scenes/D2Board.usda",
+  "sha256": {
+    "graphite-d2.bundle": "254ca36b4ba1236af21f1d7762203dda413d8f8e4939fa8e9f9730cc81b2e937",
+    "graphite-d2.scenes.json": "65412726849e0e0e857277126aa6825d926f778f48984d70a358838d02e17e2a"
+  },
+  "members": {
+    "mesh.data": 3,
+    "materialinstance.data": 12,
+    "scene.data": 1,
+    "json": 2
+  },
+  "archiveMembersReadable": 18,
+  "archiveVersion": {
+    "__index": {
+      "archiveType": 3,
+      "assetMapContentType": 5,
+      "exportVersion": 1,
+      "materialSDKVersion": 4,
+      "minCompatibleVersion": 2
+    },
+    "__type": "spatial::asset::BundleInfo",
+    "archiveType": "Zip",
+    "assetMapContentType": "ProtoBuf",
+    "exportVersion": {
+      "__index": {
+        "major": 1,
+        "minor": 2,
+        "patch": 3
+      },
+      "__type": "spatial::asset::VersionCode",
+      "major": 6,
+      "minor": 3,
+      "patch": 0
+    },
+    "materialSDKVersion": {
+      "__index": {
+        "major": 1,
+        "minor": 2,
+        "patch": 3
+      },
+      "__type": "spatial::asset::VersionCode",
+      "major": 2,
+      "minor": 24,
+      "patch": 0
+    },
+    "minCompatibleVersion": {
+      "__index": {
+        "major": 1,
+        "minor": 2,
+        "patch": 3
+      },
+      "__type": "spatial::asset::VersionCode",
+      "major": 6,
+      "minor": 1,
+      "patch": 0
+    }
+  },
+  "assetIndexPaths": [
+    "Scenes/D2Board/Root/WellOrigin/Geometry/Grid_10x20",
+    "Scenes/D2Board/Root/WellOrigin/Geometry/Shell",
+    "Scenes/D2Board/Root/WellOrigin/Geometry/ThreeLowLightInlays",
+    "Scenes/D2Board/Root/WellOrigin/Looks/AccentOne",
+    "Scenes/D2Board/Root/WellOrigin/Looks/AccentThree",
+    "Scenes/D2Board/Root/WellOrigin/Looks/AccentTwo",
+    "Scenes/D2Board/Root/WellOrigin/Looks/BevelShade",
+    "Scenes/D2Board/Root/WellOrigin/Looks/CastGraphite",
+    "Scenes/D2Board/Root/WellOrigin/Looks/DarkSeam",
+    "Scenes/D2Board/Root/WellOrigin/Looks/GridSeam",
+    "Scenes/D2Board/Root/WellOrigin/Looks/GridSlate",
+    "Scenes/D2Board/Root/WellOrigin/Looks/InsideWall",
+    "Scenes/D2Board/Root/WellOrigin/Looks/LipTop",
+    "Scenes/D2Board/Root/WellOrigin/Looks/MachinedEdge",
+    "Scenes/D2Board/Root/WellOrigin/Looks/RearGraphite"
+  ],
+  "manifestWarningCounts": {
+    "MATERIAL_NOT_IN_BUNDLE": 24
+  },
+  "manifestWarningAliases": [
+    "Scenes/D2Board/D2Well/Looks/AccentOne",
+    "Scenes/D2Board/D2Well/Looks/AccentThree",
+    "Scenes/D2Board/D2Well/Looks/AccentTwo",
+    "Scenes/D2Board/D2Well/Looks/BevelShade",
+    "Scenes/D2Board/D2Well/Looks/CastGraphite",
+    "Scenes/D2Board/D2Well/Looks/DarkSeam",
+    "Scenes/D2Board/D2Well/Looks/GridSeam",
+    "Scenes/D2Board/D2Well/Looks/GridSlate",
+    "Scenes/D2Board/D2Well/Looks/InsideWall",
+    "Scenes/D2Board/D2Well/Looks/LipTop",
+    "Scenes/D2Board/D2Well/Looks/MachinedEdge",
+    "Scenes/D2Board/D2Well/Looks/RearGraphite"
+  ],
+  "nativeLoadVerified": false
+}

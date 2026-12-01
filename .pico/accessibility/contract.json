@@ -1,0 +1,33 @@
+{
+  "contractVersion": 1,
+  "packageName": "com.example.graphitetetris.p12d60101",
+  "components": [
+    {
+      "contractId": "attachment:5a2d10cecafd1024",
+      "semanticAnchor": "5a2d10cecafd1024",
+      "kind": "attachment",
+      "source": {
+        "file": "app/src/main/java/com/example/graphitetetris/p12d60101/content/HomeVolume.kt",
+        "line": 91,
+        "endLine": 91,
+        "symbol": "HomeVolume"
+      },
+      "semanticId": "tetris.console",
+      "label": "本局信息与操作",
+      "runtimeSelector": {
+        "semanticId": "tetris.console"
+      },
+      "stateSources": [
+        "value"
+      ],
+      "actions": [],
+      "binding": {
+        "kind": "spatial",
+        "ownerExpression": "panel",
+        "sdkComponentDeclaration": true,
+        "sdkActionRegistration": true
+      }
+    }
+  ],
+  "unresolved": []
+}

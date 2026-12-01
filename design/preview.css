@@ -1,0 +1,43 @@
+:root {
+  --arcade-ink:color(display-p3 .95118 .96039 .97837);
+  --arcade-muted:color(display-p3 .70899 .75500 .79889);
+  --arcade-key:color(display-p3 .21837 .27250 .32042);
+  --arcade-primary:color(display-p3 .71228 .93713 .86945);
+  --arcade-primary-ink:color(display-p3 .09181 .14713 .13017);
+  --arcade-warning:color(display-p3 .91888 .69031 .58702);
+  --arcade-panel:color(display-p3 .11070 .15526 .17768);
+  --arcade-grid:color(display-p3 .17267 .22932 .26279);
+}
+* {box-sizing:border-box}
+[hidden] {display:none!important}
+body {margin:0; min-height:100vh; display:grid; place-items:center; background:radial-gradient(ellipse at 45% 25%,#52676c,#2c3c44 58%,#19272f 100%); color:var(--arcade-ink); font-family:system-ui,sans-serif}
+#cabinet {width:100%; height:100%; display:grid; grid-template-columns:310px 320px; justify-content:center; align-items:center; gap:34px}
+#playfield {position:relative; width:310px; height:588px; padding:0 19px; display:flex; flex-direction:column; justify-content:center; background:linear-gradient(151deg,#465960 0%,#25353b 24%,#17282f 88%,#273841); border-radius:24px; border:1px solid #64757a; box-shadow:inset 0 0 0 4px #233139,inset -4px -4px 0 1px #122229,8px 12px 0 #111e25,12px 24px 32px #101a21a0}
+.case-edge {position:absolute; top:9px; left:20px; display:flex; gap:4px}
+.case-edge i {width:12px; height:3px; border-radius:3px; background:#8dd5c1}
+.case-edge i:nth-child(2) {opacity:.65}
+.case-edge i:nth-child(3) {opacity:.35}
+.case-foot {position:absolute; bottom:8px; width:60px; height:3px; align-self:center; border-radius:3px; background:#4f6871}
+#board-grid {width:270px; height:540px; position:relative; background-color:#101c22; background-image:linear-gradient(to right,var(--arcade-grid) 1px,transparent 1px),linear-gradient(to bottom,var(--arcade-grid) 1px,transparent 1px); background-size:27px 27px; outline:1px solid #54717a; box-shadow:0 0 0 4px #11232b,0 0 0 5px #405058}
+.cell {position:absolute; border-radius:3px; background:linear-gradient(155deg,color-mix(in srgb,var(--cell),#fff 29%),var(--cell) 45%,color-mix(in srgb,var(--cell),#111d28 28%)); border:1px solid color-mix(in srgb,var(--cell),#13252e 33%); box-shadow:inset 1px 1px 0 #ffffff45,inset -2px -3px 0 #14223344; width:24px; height:24px}
+.cell.active {border-color:#f7eaff; box-shadow:inset 0 0 0 1px #ffffff80, 0 0 6px #e1c4ff44}
+.cell.ghost {border:1.5px dashed #d6c8e699; background:#d6c8e619; box-shadow:none}
+.clear-stripe {position:absolute; inset-inline:0; height:3px; background:#a5f1dd; box-shadow:0 0 8px #7ae0be88; pointer-events:none}
+body[data-state=ended] #board-grid {outline-color:#f5ad91}
+.panel {width:100%; height:100%; padding:23px; background:linear-gradient(145deg,#26383f,var(--arcade-panel) 44%); border:1px solid #597078; border-radius:22px; box-shadow:inset 0 1px #8ba4a54d,0 12px 30px #111b2466}
+#panel-header {display:grid; gap:4px}
+.eyebrow {letter-spacing:.10em}
+#readouts {display:grid; grid-template-columns:1.25fr 1fr; gap:8px 16px; padding-block:14px; border-block:1px solid #435861; font-variant-numeric:tabular-nums}
+.metric {display:grid; gap:2px; align-content:start}
+.metric sui-text {min-width:0}
+#next-region {display:flex; align-items:center; justify-content:space-between; min-height:58px}
+.next-socket {position:relative; width:126px; height:58px; background:#121f26; border:1px solid #465f6b; border-radius:10px; box-shadow:inset 0 2px 6px #0c151a}
+.next-socket .cell {width:16px; height:16px; border-radius:2px}
+#next-shape:empty::before {content:'—'; display:grid; height:100%; place-items:center; color:var(--arcade-muted)}
+.session {display:grid; align-content:start; gap:8px; min-height:0; flex:1; padding-top:14px; border-top:1px solid #435861}
+.actions {display:flex; justify-content:flex-end; gap:8px; margin-top:8px}
+.actions.pair > * {flex:1}
+.pad {display:grid; grid-template-columns:1fr 1fr; gap:8px}
+#playing-view {gap:8px}
+.play-header {display:grid; grid-template-columns:1fr auto; align-items:center; gap:8px}
+#ready-view .actions > *,#ended-view .actions > * {width:100%}
